@@ -1,10 +1,11 @@
 # Lucas Fujii
 
-Computer Science, AI Concentration @ Northeastern University<br/> 
-Sophmore<br/>
-Backend Developer | Software Engineer | Object-Oriented Design<br/>
+Computer Science, AI Concentration @ **Northeastern University**<br/> 
+Junior<br/>
+Backend Developer | Software Engineer Co-op @ **Chewy** | Object-Oriented Design<br/>
 Boston, MA<br/>
 Fujii.l@Northeastern.edu<br/>
+[Linkedin](https://www.linkedin.com/in/lucas-fujii-northeastern/)
 
 ----
 ## About Me
@@ -15,10 +16,10 @@ I am a Computer Science student at Northeastern University with a strong backgro
 ## Education
 
 **Northeastern University -- Boston, MA**<br/>
-GPA - 3.89/4.00
+GPA - 3.91/4.00
 
 **Relevant Coursework**<br/>
-Fundamentals of Computer Science I & II, Discrete Structures,  Logic & Computation, Program Design and Implementation 2, Computer Systems, Foundations of Cybersecurity
+Fundamentals of Computer Science I & II, Discrete Structures,  Logic & Computation, Program Design and Implementation 2, Computer Systems, Foundations of Cybersecurity, Algorithims and Data Structures, Foundations of Data Science, Theory of Computation, Fundamentals of AI, Machine Learning
 
 ---
 ## Activities
@@ -27,11 +28,14 @@ Fundamentals of Computer Science I & II, Discrete Structures,  Logic & Computati
 
 ---
 ## Technical Skills
-**Programming Languages:** Java, Python, Kotlin, JavaScript, OCaml, C<br/>
-**Frameworks & Libraries:** Java Swing/AWT<br/>
-**Tools & Technologies:** Git, GitHub, Maven, JUnit, Linux/Unix,<br/>
+**Languages:** Java, Kotlin, Python, OCaml, C, Assembly, TypeScript, JavaScript, SQL, Bash<br/>
+**Frameworks & Libraries:** Java Swing/AWT, Junit, SpringBoot, Playwright, React, Next.js<br/>
+**Tools & Technologies:**      Git, GitHub, Maven, Linux/Unix, AWS (DynamoDB, SQS, SNS, S3
+                                              Step Functions, Lambda, CloudWatch) Dynatrace, Datadog, Postman, Terraform, Snowflake, Jenkins, Jira, 
+                                              SonarQube, Gradle, GraphQL, Docker, Flyway, OpenAPI, Spec Driven Development (SpecKit)
+
 **Development Practices:** MVC Architecture, Asynchronous Programming<br/>
-**Other:** IntelliJ IDEA, VSCode
+**Other:** IntelliJ IDEA, VSCode, PyCharm
 
 
 
