@@ -23,7 +23,6 @@ Fundamentals of Computer Science I & II, Discrete Structures,  Logic & Computati
 ---
 ## Activities
 
-- Code4Community Jumpstart
 - PHI Gamma Delta | NU ETA chapter
 
 ---
